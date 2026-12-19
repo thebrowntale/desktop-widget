@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Desktop Widget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="sky">
+  <div class="frame">
+    <div class="topbar">
+      <span class="title">my desktop ✦</span>
+      <span class="btns">
+        <button id="addNote" title="New note">＋</button>
+        <button id="themeBtn" title="Switch theme">🎨</button>
+        <button id="closeBtn" title="Close">✕</button>
+      </span>
+    </div>
+
+    <div class="desk" id="desk">
+      <div class="trash" id="trash" title="Drag a note here">🗑</div>
+    </div>
+
+    <div class="weather" id="weather">
+      <div class="w-head">
+        <span>Weather</span>
+        <span class="units">
+          <button id="cBtn" class="on">°C</button>
+          <button id="fBtn">°F</button>
+        </span>
+      </div>
+      <div class="w-body">
+        <div class="temp" id="temp">--°</div>
+        <canvas id="pet" width="16" height="16"></canvas>
+      </div>
+      <div class="w-msg" id="wmsg">loading sky…</div>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

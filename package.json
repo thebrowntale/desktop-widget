@@ -1,0 +1,16 @@
+{
+  "name": "desktop-widget",
+  "version": "1.0.0",
+  "description": "Pixel desktop widget: weather, sticky notes, trash",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.4.11"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
