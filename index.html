@@ -5,34 +5,28 @@
   <title>Desktop Widget</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body data-theme="sky">
+<body data-theme="pink">
   <div class="frame">
     <div class="topbar">
-      <span class="title">my desktop ✦</span>
+      <span class="title" id="title">small steps every day</span>
       <span class="btns">
-        <button id="addNote" title="New note">＋</button>
         <button id="themeBtn" title="Switch theme">🎨</button>
         <button id="closeBtn" title="Close">✕</button>
       </span>
     </div>
 
-    <div class="desk" id="desk">
-      <div class="trash" id="trash" title="Drag a note here">🗑</div>
+    <div class="note">
+      <img src="assets/note.png" draggable="false" alt="" />
+      <textarea id="text" spellcheck="false" placeholder="write, or type /todo"></textarea>
     </div>
 
-    <div class="weather" id="weather">
-      <div class="w-head">
-        <span>Weather</span>
-        <span class="units">
-          <button id="cBtn" class="on">°C</button>
-          <button id="fBtn">°F</button>
-        </span>
-      </div>
-      <div class="w-body">
-        <div class="temp" id="temp">--°</div>
-        <canvas id="pet" width="16" height="16"></canvas>
-      </div>
-      <div class="w-msg" id="wmsg">loading sky…</div>
+    <div class="footer">
+      <button id="prev" title="Previous page">‹</button>
+      <span id="page">1 / 1</span>
+      <button id="next" title="Next page">›</button>
+      <span class="spacer"></span>
+      <button id="add" title="New page">＋ page</button>
+      <button id="del" title="Delete this page">🗑</button>
     </div>
   </div>
   <script src="renderer.js"></script>
